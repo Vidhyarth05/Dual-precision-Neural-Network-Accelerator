@@ -1,0 +1,19 @@
+﻿# Vivado temporary files
+*.jou
+*.log
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Vitis build outputs
+Debug/
+Release/
+*.elf
+*.elf.size
+
+# OS files
+.DS_Store
+Thumbs.db

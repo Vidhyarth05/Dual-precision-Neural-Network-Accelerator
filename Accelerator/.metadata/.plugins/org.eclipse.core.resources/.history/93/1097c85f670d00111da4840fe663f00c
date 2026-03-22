@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="Accel_Control" location="E:/Sixth_Semester/OPENLAB/Accelerator/Accel_Control" platform="E:/Sixth_Semester/OPENLAB/Accelerator/Accelerator/export/Accelerator/Accelerator.xpfm" platformUID="xilinx:zed::0.0(custom)" systemProject="Accel_Control_system" sysConfig="Accelerator" runtime="C/C++" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="f32c2205c858ca9f3426826dd68d21aa">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.908402491">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.2056135767" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

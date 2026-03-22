@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER mlp_accel
+	OPTION supported_peripherals = (mlp_accel);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = mlp_accel;
+END DRIVER
